@@ -1,7 +1,7 @@
 {
   "name": "Kho Phim VSMOV",
   "description": "Nguồn phim từ VSMOV API",
-  "manifestVersion": 1,
+  "manifestVersion": 2,
   "pluginLists": [
     "https://raw.githubusercontent.com/huynhsang0603/phim4k/refs/heads/main/plugins.json"
   ]
